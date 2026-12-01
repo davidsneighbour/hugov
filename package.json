@@ -13,7 +13,7 @@
     "@dnbhq/markdownlint-config": "2.0.0",
     "bats": "1.13.0",
     "rimraf": "6.1.4",
-    "wireit": "0.14.13"
+    "wireit": "0.15.0"
   },
   "scripts": {
     "clean": "rimraf executables/* .wireit",
