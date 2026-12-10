@@ -10,7 +10,7 @@
     "bash"
   ],
   "devDependencies": {
-    "@dnbhq/markdownlint-config": "2.0.0",
+    "@dnbhq/markdownlint-config": "2.0.1",
     "bats": "1.13.0",
     "rimraf": "6.1.4",
     "wireit": "0.14.13"
