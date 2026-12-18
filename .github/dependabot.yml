@@ -12,9 +12,9 @@ updates:
       timezone: Asia/Bangkok
     assignees:
       - davidsneighbour
-    reviewers:
-      - davidsneighbour
     target-branch: main
+    cooldown:
+      default-days: 7
     open-pull-requests-limit: 999
     pull-request-branch-name:
       separator: /
@@ -30,9 +30,9 @@ updates:
       timezone: Asia/Bangkok
     assignees:
       - davidsneighbour
-    reviewers:
-      - davidsneighbour
     target-branch: main
+    cooldown:
+      default-days: 7
     open-pull-requests-limit: 999
     pull-request-branch-name:
       separator: /
@@ -48,9 +48,9 @@ updates:
       timezone: Asia/Bangkok
     assignees:
       - davidsneighbour
-    reviewers:
-      - davidsneighbour
     target-branch: main
+    cooldown:
+      default-days: 7
     open-pull-requests-limit: 999
     pull-request-branch-name:
       separator: /
