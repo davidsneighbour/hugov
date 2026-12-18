@@ -1,5 +1,12 @@
 # Changelog
 
+## [2026.2.2](https://github.com/davidsneighbour/hugov/compare/v2026.2.1...v2026.2.2) (2026-12-18)
+
+### Build
+
+* **config:** update dependabot configuration ([b599354](https://github.com/davidsneighbour/hugov/commit/b599354675744a0fee7e3a25a89faed304ef3fba))
+* **deps:** update dependencies ([c41ced2](https://github.com/davidsneighbour/hugov/commit/c41ced2845835c792fe38251cb3e0bb0f08cdcec))
+
 ## [2026.2.1](https://github.com/davidsneighbour/hugov/compare/v2026.2.0...v2026.2.1) (2026-11-21)
 
 ### Build
