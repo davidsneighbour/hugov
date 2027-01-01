@@ -12,7 +12,7 @@
   "devDependencies": {
     "@dnbhq/markdownlint-config": "2.0.1",
     "bats": "1.13.0",
-    "rimraf": "6.1.5",
+    "rimraf": "6.1.6",
     "wireit": "0.15.0"
   },
   "scripts": {
